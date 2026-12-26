@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Local secrets and keys
+.env
+.env.*
+*.pem
+*.key
+
+# Local test data
+*.local.json
+*.backup.json
+*.xlsx
