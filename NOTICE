@@ -1,0 +1,10 @@
+Start Link includes third-party code. Each part keeps its own licence.
+
+lib/xlsx.full.min.js        SheetJS Community Edition — Apache-2.0 (lib/xlsx-LICENSE.txt)
+lib/qrcode.js               qrcode-generator by Kazuhiko Arase — MIT
+vendor/wa-js.js             WhatsApp JS library — Apache-2.0 (vendor/LICENSE-wa-js.txt)
+dictionaries/en-US-words.txt  word list — see dictionaries/LICENSE.txt
+fonts/*.woff2               see the font names in the CSS; each is under the SIL Open Font License
+
+The Start Link name, wordmark and icon are trademarks of Giftedson Bagh and are not
+covered by the AGPL licence for this repository.
